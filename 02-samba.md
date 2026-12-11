@@ -1,5 +1,6 @@
 # RAID10 to a working Samba share
 
+> [!NOTE]
 > Scope: from a completed RAID10 array to a persistent client connection to a per-machine share. Access is over Tailscale only.
 
 Placeholders: `<tailnet>` is your tailnet name, `<uuid>` is the filesystem UUID, `<drive model>` is a generic for the drives used.
