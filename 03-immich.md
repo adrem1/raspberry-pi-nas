@@ -1,8 +1,8 @@
 # Immich on Docker via OMV
 
-> [!SCOPE]
+> [!NOTE]
 > 
-> Docker installed through OMV, Immich running as an OMV Compose stack, remote access through Tailscale Serve, phone backup, ML settings, and the CLI for bulk upload.
+> Scope: Docker installed through OMV, Immich running as an OMV Compose stack, remote access through Tailscale Serve, phone backup, ML settings, and the CLI for bulk upload.
 
 Placeholders: `<tailnet>` is your tailnet name, `<uuid>` is the filesystem UUID, `<key>` is an API key, `<immich-port>` is the HTTPS port Serve uses for Immich, `<omv-port>` is the HTTPS port Serve uses for the OMV UI.
 
